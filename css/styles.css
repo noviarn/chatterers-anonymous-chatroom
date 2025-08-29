@@ -1,0 +1,146 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900");
+
+:root {
+  --header-height: 3.5rem;
+
+  /* colors */
+  --color-sand: #d6baa3;
+  --color-cream: #f6efeb;
+  --color-white: #ffffff;
+  --color-black: #000000;
+}
+
+/* base css */
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-black);
+}
+
+/* header css */
+
+.header {
+  background-color: var(--color-sand);
+  color: var(--color-cream);
+  position: fixed;
+  width: 100%;
+  padding-inline: 2rem;
+  top: 0;
+  left: 0;
+}
+
+.nav__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: var(--header-height);
+}
+
+.header__settings {
+  font-size: 1.5rem;
+  transition: transform 0.5s;
+  cursor: pointer;
+}
+
+.header__settings:hover {
+  transform: translateY(-0.25rem);
+}
+
+/* main chat area css */
+
+.chats__container {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  margin-inline: 2rem;
+  margin-top: 4.5rem;
+  height: calc(100vh - 10rem);
+}
+
+.chat__result {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.chat__bubble {
+  background-color: var(--color-cream);
+  border: 2.5px solid var(--color-sand);
+  width: fit-content;
+  max-width: 40rem;
+  height: fit-content;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  padding-inline: 0.875rem;
+  padding-block: 0.875rem;
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  color: var(--color-black);
+  margin-bottom: 0.5rem;
+}
+
+.footer {
+  background-color: var(--color-sand);
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  padding-block: 1.25rem;
+  padding-inline: 2rem;
+}
+
+/* input chat area css */
+
+.chat__box {
+  background-color: var(--color-cream);
+  width: 100%;
+  height: 2.5rem;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  padding-inline: 0.875rem;
+}
+
+.chat__type {
+  width: 100%;
+  margin-right: 0.5rem;
+  font-size: 1rem;
+  border: none;
+  background: none;
+  outline: none;
+  resize: none;
+  overflow-x: hidden;
+  overflow-y: scroll;
+  font-family: "Inter", sans-serif;
+}
+
+.chat__type::-webkit-scrollbar {
+  width: 5px;
+}
+
+.chat__type::-webkit-scrollbar-thumb {
+  background-color: var(--color-sand);
+  border-radius: 5px;
+  cursor: auto;
+}
+
+.chat__type:focus::placeholder {
+  color: transparent;
+}
+
+.chat__send-btn {
+  all: unset;
+  cursor: pointer;
+  padding: 0;
+  font-size: 1.5rem;
+}
+
+.chat__send-btn i {
+  color: var(--color-sand);
+}

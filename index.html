@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>chatterers | Anonymous Chatroom</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <!-- remixicon -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- header -->
+    <header class="header">
+      <nav class="nav__container">
+        <h1 class="header__title">chatterers.</h1>
+        <div class="header__settings">
+          <i class="ri-settings-3-line"></i>
+        </div>
+      </nav>
+    </header>
+    <!-- header -->
+    <!-- main chat area -->
+    <main>
+      <section class="chats__container">
+        <div id="chat-result" class="chat__result"></div>
+      </section>
+    </main>
+    <!-- main chat area -->
+    <!-- input chat area -->
+    <footer class="footer">
+      <div class="chat__box">
+        <textarea
+          placeholder="Type here..."
+          class="chat__type"
+          rows="1"
+          id="chat-type"
+          aria-label="Chat input"
+        ></textarea>
+        <button class="chat__send-btn" onclick="sendText()">
+          <i class="ri-arrow-up-circle-line"></i>
+        </button>
+      </div>
+    </footer>
+    <!-- input chat area -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
